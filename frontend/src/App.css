@@ -1,0 +1,48 @@
+.app {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: system-ui, sans-serif;
+}
+
+.status {
+  margin: 1rem 0;
+  padding: 0.75rem 1rem;
+  background: #f4f4f5;
+  border-radius: 0.5rem;
+}
+
+.job-form {
+  display: grid;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+
+.job-form input,
+.job-form select,
+.job-form button {
+  padding: 0.5rem;
+  font-size: 1rem;
+}
+
+.job-list {
+  list-style: none;
+  padding: 0;
+}
+
+.job-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.badge {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  padding: 0.25rem 0.5rem;
+  background: #e0e7ff;
+  border-radius: 999px;
+  color: #3730a3;
+}

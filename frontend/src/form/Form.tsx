@@ -34,7 +34,7 @@ const Form = () => {
     const handleSubmit = (e: { preventDefault: () => void; }) => {
         e.preventDefault();
 
-        fetch('/api/jobs', {
+        fetch('/api/create-job', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify(form),
@@ -54,11 +54,6 @@ const Form = () => {
             <div>
                 <label htmlFor={payID}>Pay</label>
                 <input type='text' id={payID} name="pay" value={form.pay} onChange={changeHandler('pay')} />
-            </div>
-            <div>
-                <label htmlFor={statusID}>Status</label>
-                <input type='text' id={statusID} name="status" value={form.status} onChange={changeHandler('status')} />
-                {/*create options to select instead of text*/}
             </div>
             <div>
                 <label htmlFor={urlID}>URL</label>

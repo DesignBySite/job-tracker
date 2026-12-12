@@ -33,7 +33,9 @@ app.get('/api/jobs', async (req, res, next) => {
 app.post('/api/create-job', async (req, res, next) => {
   // TODO: validate req.body, insert a job into the database, return the new row
   try {
-    console.log(req.body.entries())
+    console.log(req.body)
+    pool.query("INSERT ")
+    return res.status(200).send('success')
   } catch {
     res.status(501).json({ message: 'POST /api/jobs not implemented yet' });
   }

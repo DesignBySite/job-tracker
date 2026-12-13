@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import './App.css'
 import Form from './form/Form';
+import List from './list/List';
 
 function App() {
   const [health, setHealth] = useState<{ status: string; db?: string; error?: string } | null>(null)
@@ -21,6 +22,7 @@ function App() {
         <strong>DB:</strong> {health?.db || 'unknown'}
       </div>
       <Form />
+      <List />
     </div>
   )
 }

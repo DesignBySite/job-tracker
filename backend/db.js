@@ -7,7 +7,7 @@ export const pool = new Pool({
   port: Number(process.env.PGPORT || 5432),
   database: process.env.PGDATABASE || 'jobtracker',
   user: process.env.PGUSER || 'jobtracker',
-  password: process.env.PGPASSWORD,
+  password: process.env.POSTGRES_PASSWORD,
 });
 
 pool.on('error', (err) => {

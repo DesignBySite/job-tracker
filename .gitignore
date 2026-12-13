@@ -15,3 +15,4 @@ frontend/dist-ssr
 .DS_Store
 *.log
 docker-compose.yml
+.env

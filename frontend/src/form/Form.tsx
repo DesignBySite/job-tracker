@@ -1,6 +1,6 @@
 import { useId, useState } from "react";
 
-interface FormValues {
+export interface FormValues {
     company: string;
     title: string;
     pay: string;
@@ -23,7 +23,6 @@ const Form = () => {
     const companyID = useId();
     const titleID = useId();
     const payID = useId();
-    const statusID = useId();
     const urlID = useId();
     const notesID = useId();
 
